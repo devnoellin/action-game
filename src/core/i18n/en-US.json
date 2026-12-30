@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "gameTitle": "Martial Rumble",
+    "documentTitle": "MARTIAL RUMBLE — 2.5D Action Brawler"
+  },
+  "common": {
+    "localeSwitchLabel": "繁中",
+    "localeSwitchAria": "Switch to Traditional Chinese",
+    "toggleMuteAria": "Toggle audio mute",
+    "closeModalAria": "Close window",
+    "mpUnit": "MP"
+  },
+  "modes": {
+    "stage": {
+      "title": "Stage Mode",
+      "code": "STAGE"
+    },
+    "vs": {
+      "title": "Versus Mode",
+      "code": "VERSUS"
+    },
+    "survival": {
+      "title": "Endless Survival",
+      "code": "SURVIVAL"
+    }
+  },
+  "title": {
+    "keyArtAlt": "Martial Rumble ancient citadel key art",
+    "brandSubtitle": "MARTIAL RUMBLE",
+    "controlsButton": "Controls",
+    "recordsButton": "Records",
+    "modeMenuAria": "Game mode selection menu"
+  },
+  "records": {
+    "eyebrow": "BATTLE RECORD",
+    "title": "Martial Records",
+    "trophyAlt": "Martial records trophy",
+    "closeAria": "Close battle records window",
+    "stageClearProgress": "Stage Clear Progress",
+    "bestSurvivalWave": "Best Survival Wave",
+    "totalWins": "Total Wins",
+    "totalKoCount": "Total KOs"
+  },
+  "controls": {
+    "eyebrow": "COMMAND LIST",
+    "title": "Controls & Move List",
+    "customizeHint": "Click any keycap to rebind (Double-tap Left/Right to dash · Xbox / PS gamepads supported)",
+    "resetButton": "Reset Defaults",
+    "p1Badge": "1P",
+    "p1Title": "Player 1 Key Bindings",
+    "p2Badge": "2P",
+    "p2Title": "Local 2P Key Bindings",
+    "pressNewKeyLabel": "Press Key",
+    "specialsTitle": "Signature Special Moves",
+    "specialsHint": "Hold Guard with Direction + Attack / Jump",
+    "slots": {
+      "up": "Move Up",
+      "down": "Move Down",
+      "left": "Move Left",
+      "right": "Move Right",
+      "attack": "Melee / Pick Up",
+      "ranged": "Ranged / Throw",
+      "jump": "Jump",
+      "defend": "Guard / Special"
+    }
+  },
+  "specialInputs": {
+    "fwdAtk": "DEF + FWD + ATK",
+    "upAtk": "DEF + UP + ATK",
+    "fwdJmp": "DEF + FWD + JMP",
+    "upJmp": "DEF + UP + JMP"
+  },
+  "roster": {
+    "backToTitle": "Title",
+    "controlsButton": "Controls",
+    "startBattleButton": "Start Battle",
+    "statHp": "HP",
+    "statMp": "MP",
+    "statAttack": "ATK",
+    "statMobility": "SPD",
+    "teamStepTitle": "Battle Roster (Add 2P or AI)",
+    "pickHeroTitle": "Select Hero",
+    "stageStepTitle": "Select Battlefield",
+    "teamBlueShort": "BLU",
+    "teamRedShort": "RED",
+    "p1Short": "1P",
+    "p2Short": "2P",
+    "p1Label": "1P Player",
+    "p2Label": "2P Local",
+    "aiShort": "AI{index}",
+    "aiLabel": "CPU #{index}",
+    "joinP2Label": "Add 2P Local",
+    "joinAiLabel": "Add CPU #{index}",
+    "removeSlotAria": "Remove {slot}",
+    "preset1v1": "1v1 Duel",
+    "preset2v2": "2v2 Tag",
+    "preset4v4": "All-Out",
+    "presetP1P2": "1P vs 2P"
+  },
+  "battle": {
+    "loadingBattlefield": "Loading Battlefield...",
+    "hintMove": "Move",
+    "hintAttack": "Melee/Pickup",
+    "hintRanged": "Ranged/Throw",
+    "hintJump": "Jump",
+    "hintDefend": "Guard",
+    "hintPause": "Esc Pause",
+    "controllerPrefix": {
+      "p1": "1P ",
+      "p2": "2P ",
+      "ai": "AI "
+    },
+    "hud": {
+      "comboTierHigh": "UNSTOPPABLE!",
+      "comboTierMid": "BLITZ COMBO!",
+      "comboTierBase": "COMBO",
+      "heldItemAlt": "Held weapon",
+      "bossAlt": "Crimson Eclipse Overlord",
+      "goArrowAlt": "Advance right GO",
+      "koBadge": "KO",
+      "stageZone": "Zone {current}/{total}",
+      "survivalWave": "Wave {wave}",
+      "vsModeLabel": "Arena Versus",
+      "openControlsAria": "Controls & Move List",
+      "pauseAria": "Pause game"
+    },
+    "pause": {
+      "eyebrow": "PAUSED",
+      "title": "Battle Paused",
+      "resume": "Resume Battle",
+      "restart": "Restart Match",
+      "openRoster": "Change Roster",
+      "goTitle": "Return to Title"
+    },
+    "result": {
+      "stageClearCode": "STAGE CLEAR",
+      "stageClearTitle": "Stage Cleared",
+      "victoryCode": "VICTORY",
+      "victoryTitle": "Glorious Victory",
+      "defeatCode": "DEFEAT",
+      "defeatTitle": "Fallen in Battle",
+      "rankEyebrow": "RANK",
+      "elapsedLabel": "Elapsed Time",
+      "totalKillsLabel": "Total KOs",
+      "totalDamageLabel": "Total Damage",
+      "mvpBadge": "MVP",
+      "killsPrefix": "KOs",
+      "damagePrefix": "DMG",
+      "nextStageButton": "Next Stage",
+      "restartButton": "Rematch",
+      "openRosterButton": "Change Roster",
+      "goTitleButton": "Return to Title"
+    },
+    "touch": {
+      "padAria": "Touch virtual gamepad",
+      "rangedShort": "RNG",
+      "defendShort": "DEF",
+      "attackShort": "ATK",
+      "jumpShort": "JMP"
+    },
+    "banner": {
+      "stageStart": "STAGE {order} — {stageName}",
+      "survivalWave": "ENDLESS SURVIVAL — WAVE {wave}!",
+      "vsStart": "ARENA VERSUS — FIGHT!",
+      "zoneClear": "ZONE CLEAR!",
+      "bossPhaseTwo": "ECLIPSE AWAKENING! PHASE TWO BEGINS",
+      "bossRuneBlast": "CRIMSON RUNE BLAST! JUMP OR DASH TO EVADE"
+    },
+    "floating": {
+      "blocked": "GUARD -{damage}",
+      "specialCast": "{move}!"
+    }
+  },
+  "fighters": {
+    "chixiao": {
+      "name": "Chixiao",
+      "title": "Crimson Flame",
+      "combatRole": "Fierce Melee × Flame Wave",
+      "quote": "Where dragonfire rises, no defense can endure!",
+      "specials": {
+        "fwd_atk": "Crimson Flame Wave",
+        "up_atk": "Rising Dragon Fist",
+        "fwd_jmp": "Blazing Gale Rush",
+        "up_jmp": "Lotus Inferno Nova"
+      }
+    },
+    "frost": {
+      "name": "Bingyu",
+      "title": "Frost Arcanist",
+      "combatRole": "Ranged Spells × Frost Control",
+      "quote": "Within the silent snow, victory is already sealed.",
+      "specials": {
+        "fwd_atk": "Seeking Frost Orb",
+        "up_atk": "Glacial Spike",
+        "fwd_jmp": "Frostbite Dash",
+        "up_jmp": "Frostblade Vortex"
+      }
+    },
+    "zephyr": {
+      "name": "Canglan",
+      "title": "Jade Gale Blade",
+      "combatRole": "Swift Slashes × Mid-Range Gale",
+      "quote": "When my twin blades flash, not even the wind keeps pace.",
+      "specials": {
+        "fwd_atk": "Gale Crescent Slash",
+        "up_atk": "Swallow Flurry",
+        "fwd_jmp": "Flashstep Pierce",
+        "up_jmp": "Emerald Tempest"
+      }
+    },
+    "volt": {
+      "name": "Tieyue",
+      "title": "Thunder Vanguard",
+      "combatRole": "Heavy Brawler × Seismic Thunder",
+      "quote": "While thunder grips my gauntlets, none shall pass!",
+      "specials": {
+        "fwd_atk": "Thunder Quake Wave",
+        "up_atk": "Earthshaker Fist",
+        "fwd_jmp": "Volt Shoulder Charge",
+        "up_jmp": "Skyfall Thunderburst"
+      }
+    },
+    "bandit": {
+      "name": "Street Rogue",
+      "title": "Wandering Grunt",
+      "combatRole": "Melee Swarm"
+    },
+    "archer": {
+      "name": "Shadow Archer",
+      "title": "Ranged Ambusher",
+      "combatRole": "Ranged Volley",
+      "specials": {
+        "fwd_atk": "Piercing Arrow"
+      }
+    },
+    "knight": {
+      "name": "Ironclad Halberdier",
+      "title": "Fortress Elite",
+      "combatRole": "Armored Vanguard",
+      "specials": {
+        "fwd_jmp": "Heavy Halberd Charge"
+      }
+    },
+    "boss": {
+      "name": "Eclipse Overlord Yuanjin",
+      "title": "Sovereign of the Altar",
+      "combatRole": "All-Range Boss",
+      "specials": {
+        "fwd_atk": "Crimson Eclipse Orb",
+        "up_jmp": "Lunar Eclipse Burst"
+      }
+    }
+  },
+  "stages": {
+    "stage01": {
+      "name": "Lionheart Town — Grand Plaza",
+      "shortName": "Lionheart",
+      "description": "Old Gate → Market Plaza → Stone Lion Steps"
+    },
+    "stage02": {
+      "name": "Misty Bamboo — Ancient Bridge",
+      "shortName": "Bamboo",
+      "description": "Bamboo Shrine → Waterfall Bridge → Cliff Pavilion"
+    },
+    "stage03": {
+      "name": "Ironwall Fortress — Ramparts",
+      "shortName": "Ironwall",
+      "description": "Outer Watchtower → Brazier Battlements → Twin-Cauldron Court"
+    },
+    "stage04": {
+      "name": "Crimson Eclipse — Overlord Hall",
+      "shortName": "Eclipse",
+      "description": "Chained Bridge → Rune Gallery → Eclipse Altar"
+    }
+  }
+}

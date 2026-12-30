@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "gameTitle": "武林大亂鬥",
+    "documentTitle": "武林大亂鬥 MARTIAL RUMBLE"
+  },
+  "common": {
+    "localeSwitchLabel": "EN",
+    "localeSwitchAria": "切換為英文介面",
+    "toggleMuteAria": "開關音效",
+    "closeModalAria": "關閉視窗",
+    "mpUnit": "MP"
+  },
+  "modes": {
+    "stage": {
+      "title": "闖關模式",
+      "code": "STAGE"
+    },
+    "vs": {
+      "title": "對戰模式",
+      "code": "VERSUS"
+    },
+    "survival": {
+      "title": "無盡生存",
+      "code": "SURVIVAL"
+    }
+  },
+  "title": {
+    "keyArtAlt": "武林大亂鬥古城主視覺",
+    "brandSubtitle": "MARTIAL RUMBLE",
+    "controlsButton": "招式表",
+    "recordsButton": "戰績",
+    "modeMenuAria": "遊戲模式選單"
+  },
+  "records": {
+    "eyebrow": "BATTLE RECORD",
+    "title": "武林戰績錄",
+    "trophyAlt": "武林戰績",
+    "closeAria": "關閉戰績視窗",
+    "stageClearProgress": "關卡制霸進度",
+    "bestSurvivalWave": "生存最高波次",
+    "totalWins": "累計勝場",
+    "totalKoCount": "累計擊倒"
+  },
+  "controls": {
+    "eyebrow": "COMMAND LIST",
+    "title": "操作與招式表",
+    "customizeHint": "點擊任意鍵帽即可自訂按鍵（連按左右衝刺 · 同步支援 Xbox / PS 遊戲手把）",
+    "resetButton": "恢復預設鍵位",
+    "p1Badge": "1P",
+    "p1Title": "玩家鍵位配置",
+    "p2Badge": "2P",
+    "p2Title": "同機雙打鍵位",
+    "pressNewKeyLabel": "按新鍵",
+    "specialsTitle": "四主角專屬必殺技",
+    "specialsHint": "按住防禦鍵搭配方向與攻／跳施放",
+    "slots": {
+      "up": "上移",
+      "down": "下移",
+      "left": "左移",
+      "right": "右移",
+      "attack": "近戰 / 撿取",
+      "ranged": "遠程 / 投擲",
+      "jump": "跳躍",
+      "defend": "防禦 / 必殺起手"
+    }
+  },
+  "specialInputs": {
+    "fwdAtk": "防禦 + 前 + 攻",
+    "upAtk": "防禦 + 上 + 攻",
+    "fwdJmp": "防禦 + 前 + 跳",
+    "upJmp": "防禦 + 上 + 跳"
+  },
+  "roster": {
+    "backToTitle": "返回大廳",
+    "controlsButton": "招式表",
+    "startBattleButton": "開始戰鬥",
+    "statHp": "生命",
+    "statMp": "魔力",
+    "statAttack": "攻擊",
+    "statMobility": "機動",
+    "teamStepTitle": "參戰隊伍（可加入 2P 或電腦）",
+    "pickHeroTitle": "挑選英雄",
+    "stageStepTitle": "選擇戰場",
+    "teamBlueShort": "藍",
+    "teamRedShort": "紅",
+    "p1Short": "1P",
+    "p2Short": "2P",
+    "p1Label": "1P 玩家",
+    "p2Label": "2P 雙打",
+    "aiShort": "AI{index}",
+    "aiLabel": "電腦 #{index}",
+    "joinP2Label": "加入 2P 雙打",
+    "joinAiLabel": "加入電腦 #{index}",
+    "removeSlotAria": "移除 {slot}",
+    "preset1v1": "1v1 單挑",
+    "preset2v2": "2v2 雙打",
+    "preset4v4": "大亂鬥",
+    "presetP1P2": "1P vs 2P"
+  },
+  "battle": {
+    "loadingBattlefield": "戰場載入中...",
+    "hintMove": "走位",
+    "hintAttack": "近戰/撿取",
+    "hintRanged": "遠程/投擲",
+    "hintJump": "跳躍",
+    "hintDefend": "防禦",
+    "hintPause": "Esc 暫停",
+    "controllerPrefix": {
+      "p1": "1P ",
+      "p2": "2P ",
+      "ai": "AI "
+    },
+    "hud": {
+      "comboTierHigh": "無雙亂舞！",
+      "comboTierMid": "疾風連斬！",
+      "comboTierBase": "連擊",
+      "heldItemAlt": "持有道具",
+      "bossAlt": "赤蝕魔王",
+      "goArrowAlt": "向右前進 GO",
+      "koBadge": "KO",
+      "stageZone": "區域 {current}/{total}",
+      "survivalWave": "第 {wave} 波",
+      "vsModeLabel": "廣域對戰",
+      "openControlsAria": "操作與招式表",
+      "pauseAria": "暫停遊戲"
+    },
+    "pause": {
+      "eyebrow": "PAUSED",
+      "title": "戰鬥暫停",
+      "resume": "繼續戰鬥",
+      "restart": "重新開始",
+      "openRoster": "重選角色",
+      "goTitle": "回大廳"
+    },
+    "result": {
+      "stageClearCode": "STAGE CLEAR",
+      "stageClearTitle": "關卡突破",
+      "victoryCode": "VICTORY",
+      "victoryTitle": "光榮獲勝",
+      "defeatCode": "DEFEAT",
+      "defeatTitle": "戰敗倒下",
+      "rankEyebrow": "RANK",
+      "elapsedLabel": "戰鬥耗時",
+      "totalKillsLabel": "總計擊倒",
+      "totalDamageLabel": "總輸出傷害",
+      "mvpBadge": "MVP",
+      "killsPrefix": "擊倒",
+      "damagePrefix": "傷害",
+      "nextStageButton": "前進下一關",
+      "restartButton": "再戰一場",
+      "openRosterButton": "重選角色",
+      "goTitleButton": "回大廳"
+    },
+    "touch": {
+      "padAria": "觸控虛擬手把",
+      "rangedShort": "遠",
+      "defendShort": "防",
+      "attackShort": "攻",
+      "jumpShort": "跳"
+    },
+    "banner": {
+      "stageStart": "STAGE {order} — {stageName}",
+      "survivalWave": "無盡生存 — 第 {wave} 波來襲！",
+      "vsStart": "廣域對戰開始 — FIGHT!",
+      "zoneClear": "區域淨空！",
+      "bossPhaseTwo": "赤蝕魔王覺醒！二階段狂暴開啟",
+      "bossRuneBlast": "赤蝕符文震爆！跳躍或衝刺閃避"
+    },
+    "floating": {
+      "blocked": "格擋 -{damage}",
+      "specialCast": "{move}！"
+    }
+  },
+  "fighters": {
+    "chixiao": {
+      "name": "赤霄",
+      "title": "緋焰拳俠",
+      "combatRole": "近戰猛攻 × 遠程炎浪",
+      "quote": "龍焰燃起之處，沒有攻不破的防線！",
+      "specials": {
+        "fwd_atk": "赤霄炎浪",
+        "up_atk": "緋龍昇天拳",
+        "fwd_jmp": "焚風烈衝",
+        "up_jmp": "紅蓮爆界"
+      }
+    },
+    "frost": {
+      "name": "冰羽",
+      "title": "寒冰術師",
+      "combatRole": "遠程法術 × 冰霜控場",
+      "quote": "靜謐的霜雪之中，早已經決定勝負。",
+      "specials": {
+        "fwd_atk": "追蹤寒冰彈",
+        "up_atk": "冰晶突刺",
+        "fwd_jmp": "霜凍突進",
+        "up_jmp": "霜旋召喚劍"
+      }
+    },
+    "zephyr": {
+      "name": "蒼嵐",
+      "title": "碧嵐劍客",
+      "combatRole": "高速近斬 × 中距劍氣",
+      "quote": "雙刃掠過之際，連風都追不上我的身形。",
+      "specials": {
+        "fwd_atk": "疾風月牙斬",
+        "up_atk": "飛燕連斬",
+        "fwd_jmp": "瞬步穿刺",
+        "up_jmp": "翠嵐龍捲"
+      }
+    },
+    "volt": {
+      "name": "鐵嶽",
+      "title": "迅雷鐵衛",
+      "combatRole": "重甲近戰 × 震地雷波",
+      "quote": "只要拳套還握著雷鳴，就沒人能踏過我身後一步！",
+      "specials": {
+        "fwd_atk": "雷霆震地波",
+        "up_atk": "撼地雷拳",
+        "fwd_jmp": "奔雷肩撞",
+        "up_jmp": "落雷爆裂"
+      }
+    },
+    "bandit": {
+      "name": "街頭流寇",
+      "title": "浪人雜兵",
+      "combatRole": "近戰圍攻"
+    },
+    "archer": {
+      "name": "幽影弓手",
+      "title": "遠程伏兵",
+      "combatRole": "遠程射擊",
+      "specials": {
+        "fwd_atk": "貫穿疾箭"
+      }
+    },
+    "knight": {
+      "name": "玄鐵重甲兵",
+      "title": "要塞菁英",
+      "combatRole": "重甲近戰",
+      "specials": {
+        "fwd_jmp": "重戟突擊"
+      }
+    },
+    "boss": {
+      "name": "赤蝕魔王・淵燼",
+      "title": "祭壇統治者",
+      "combatRole": "遠近全能首領",
+      "specials": {
+        "fwd_atk": "赤蝕魔彈",
+        "up_jmp": "蝕月震爆"
+      }
+    }
+  },
+  "stages": {
+    "stage01": {
+      "name": "赤獅古城・長街廣場",
+      "shortName": "赤獅古城",
+      "description": "古城門 → 市集廣場 → 石獅大階"
+    },
+    "stage02": {
+      "name": "幽篁竹林・古道吊橋",
+      "shortName": "幽篁竹林",
+      "description": "竹林神祠 → 瀑布吊橋 → 懸崖練武亭"
+    },
+    "stage03": {
+      "name": "玄鐵要塞・城牆長廊",
+      "shortName": "玄鐵要塞",
+      "description": "外城箭樓 → 火盆城垛 → 雙火鼎中庭"
+    },
+    "stage04": {
+      "name": "赤曜祭壇・魔王殿堂",
+      "shortName": "赤曜祭壇",
+      "description": "鎖鏈長橋 → 符文迴廊 → 日蝕祭壇"
+    }
+  }
+}
