@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "🔍 [pre-commit] 執行 action-game i18n、紅線、ESLint、TypeScript 與單元測試..."
+npm run verify:i18n && npm run verify:guardrails && npm run typecheck && npm run lint && npm run test
