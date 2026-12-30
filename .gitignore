@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.db
+*.sqlite
+*.tsbuildinfo
+*.log
+coverage/
